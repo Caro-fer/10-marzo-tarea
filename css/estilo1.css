@@ -1,0 +1,145 @@
+*{
+    padding: 6px;
+    margin: 2px;
+}
+body{
+    background-color: red;
+}
+.padre{
+    background-color: rgb(255, 0, 0);
+    display: grid;
+    grid-gap: 5px;
+    grid-template-columns: repeat(3,1fr);
+    grid-template-rows: 2fr 2fr 3fr 3fr 3fr 2fr 2fr;
+    grid-template-areas:"nombre nombre nombre"
+                         "caja1 caja2 caja3"
+                         "caja4 caja4 caja5"
+                         "caja4 caja4 caja6"
+                         "caja4 caja4 caja7"
+                         "caja8 caja9 caja10"
+                         "caja8 caja11 caja10";
+                         
+ } 
+.nombre{ 
+    background-color:yellow;
+    grid-area: nombre;
+    font-family: Courier;
+    font-weight: bold;
+    font-size: x-large;
+    text-align: center;
+}
+.caja1{ 
+    background-color: yellow;
+    grid-area: caja1;
+}
+.caja2{
+    background-color: yellow;
+    grid-area: caja2;
+}
+.caja3{
+    background-color: yellow;
+    grid-area: caja3;
+}
+.caja4{
+    background-color: yellow;
+    grid-area: caja4;
+    padding: 0px;
+    margin: 0px;
+    display: grid ;
+    grid-gap: 1px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr 2fr 3fr;
+    grid-template-areas:"oreja1 oreja2 "
+                        " cabeza caja4 "
+                        " cuerpo caja4";
+   
+}
+.caja5{
+    background-color: yellow;
+    grid-area: caja5;    
+}
+.caja6{
+    background-color: yellow;
+    grid-area: caja6;    
+}
+.caja7{
+    background-color: yellow;
+    grid-area: caja7;    
+}
+.caja8{
+    background-color: yellow;
+    grid-area: caja8;    
+}
+.caja9{
+    background-color: yellow;
+    grid-area: caja9;    
+}.caja10{
+    background-color: yellow;
+    grid-area: caja10;
+    font-family: Courier;
+    font-weight: bold;    
+}.caja11{
+    background-color:yellow;
+    grid-area: caja11;    
+}
+.oreja1{
+    background-color: cyan;
+    grid-area: oreja1;
+    width: 20%;
+    height: 20%;
+    border-radius: 50%;
+    margin: 10px;
+    
+}
+.oreja2{
+    background-color: cyan;
+    grid-area: oreja2;
+    width: 20%;
+    height: 20%;
+    border-radius: 50%;
+    margin: 10px;
+}
+.cabeza{
+    background-color: blue;
+    grid-area: cabeza;
+    width: 40%;
+    height: 40%;
+    border-radius: 50%;
+    display: grid ;
+    grid-gap: 3px;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 2fr 1fr;
+    grid-template-areas:"ojo1 ojo2 "
+                        "boca boca";
+    align-items: center;
+
+}
+.cuerpo{
+    background-color: blue;
+    grid-area: cuerpo;
+    width: 70%;
+    height: 70%;
+    border-radius: 50%;
+    align-items: center;
+}
+.ojo1{
+    background-color: brown;
+    grid-area: ojo1;
+    width: 10%;
+    height: 10%;
+    border-radius: 50%;
+}
+.ojo2{
+    background-color: brown;
+    grid-area: ojo2;
+    width: 10%;
+    height: 10%;
+    border-radius: 50%;
+}
+.boca{
+    background-color: brown;
+    grid-area: boca;
+    width: 40%;
+    height: 1px;
+    border-radius: 40%;
+}
